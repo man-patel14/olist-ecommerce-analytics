@@ -1,0 +1,12 @@
+Copyright (c) 2026 Man Patel. All rights reserved.
+
+This repository is published for viewing and evaluation, for example by recruiters and
+reviewers reading the code and results. No licence is granted to copy, modify, redistribute,
+sublicense or use the code, documentation or results commercially, in whole or in part,
+without prior written permission from the copyright holder.
+
+The Olist dataset used to produce the results is the "Brazilian E-Commerce Public Dataset by
+Olist" published on Kaggle and is not included in this repository. It remains subject to its
+own licence terms.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
